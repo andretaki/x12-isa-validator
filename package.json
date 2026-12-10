@@ -1,0 +1,32 @@
+{
+  "name": "x12-isa-validator",
+  "version": "0.1.0",
+  "description": "Zero-dependency ANSI X12 EDI pre-flight envelope validator & CLI (ISA 106-char padding, GS/GE, ST/SE segment counts, IEA parity) for 850/810/856/855/846/997.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "bin": {
+    "x12-lint": "./bin/x12-lint.mjs"
+  },
+  "scripts": {
+    "test": "node test/validator.test.mjs"
+  },
+  "keywords": [
+    "edi",
+    "x12",
+    "ansi-x12",
+    "sps-commerce",
+    "850",
+    "810",
+    "856",
+    "supply-chain",
+    "b2b",
+    "validator"
+  ],
+  "homepage": "https://www.phasekind.com/tools/x12-edi-validator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andretaki/x12-isa-validator.git"
+  },
+  "author": "PHASEKIND <andre@phasekind.com>",
+  "license": "MIT"
+}
